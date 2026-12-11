@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#082b50">
+  <meta name="description" content="AASTMT Alumni Center services and benefits for graduates.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/app-icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>AASTMT Alumni Services Hub</title>
+  <style>
+    :root{--navy:#082b50;--navy2:#061f3c;--teal:#19c5cf;--ink:#10284a}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:Arial,sans-serif;background:linear-gradient(160deg,var(--navy),var(--navy2));color:white}
+    .page{max-width:980px;margin:auto;padding:calc(22px + env(safe-area-inset-top)) 16px calc(34px + env(safe-area-inset-bottom))}
+    header{text-align:center;padding:12px 0 22px}
+    .brand{font-size:13px;letter-spacing:1.8px;color:#c7d8e9;font-weight:700}
+    h1{font-size:clamp(27px,5vw,42px);margin:18px 0 8px;line-height:1.1}
+    h1 span{color:var(--teal)}
+    .subtitle{color:#d7e3ef;font-size:16px;line-height:1.5;margin:0 auto;max-width:560px}
+    .rule{height:4px;width:82px;background:var(--teal);border-radius:9px;margin:20px auto 26px}
+    .install-wrap{display:flex;justify-content:center;margin:-8px 0 22px}
+    .install{display:none;border:1px solid #7ce5e8;background:#e8fbfc;color:#07304f;border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;cursor:pointer}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .service{display:flex;align-items:center;gap:14px;min-height:116px;padding:17px 16px;border-radius:20px;background:#f7fbff;color:var(--ink);text-decoration:none;box-shadow:0 8px 22px #00152b55;transition:transform .15s ease}
+    .service:active{transform:scale(.985)}
+    .ico{flex:0 0 52px;width:52px;height:52px;border-radius:16px;background:#e4f5f8;display:grid;place-items:center;font-size:27px}
+    .copy{min-width:0}.copy strong{display:block;font-size:16px;line-height:1.2;margin-bottom:6px}
+    .copy small{display:block;color:#53677e;font-size:13px;line-height:1.35}
+    .arrow{margin-left:auto;color:#078aa6;font-size:25px;font-weight:bold}
+    .footer{text-align:center;margin-top:30px;padding-top:20px;border-top:1px solid #ffffff35}
+    .footer strong{display:block;font-size:19px;margin-bottom:14px}
+    .social{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .social a{color:white;text-decoration:none;border:1px solid #ffffff55;border-radius:30px;padding:10px 16px;font-size:14px}
+    .note{font-size:11px;color:#a9bfd4;text-align:center;margin-top:22px}
+    .install-help{display:none;max-width:520px;margin:12px auto 0;padding:12px 14px;border:1px solid #ffffff40;border-radius:12px;color:#e7f2fa;font-size:13px;line-height:1.5}
+    @media(max-width:560px){
+      .page{padding:calc(16px + env(safe-area-inset-top)) 12px calc(26px + env(safe-area-inset-bottom))}
+      .grid{grid-template-columns:1fr;gap:11px}
+      .service{min-height:96px;padding:13px}
+      .ico{width:46px;height:46px;flex-basis:46px;font-size:24px}
+      .copy strong{font-size:15px}
+    }
+  </style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div class="brand">AASTMT ALUMNI CENTER</div>
+    <h1>AASTMT Alumni Services <span>Hub</span></h1>
+    <p class="subtitle">Explore the services and benefits available for AASTMT graduates.</p>
+    <div class="rule"></div>
+    <div class="install-wrap"><button class="install" id="installBtn">＋ Install Alumni Hub</button></div>
+    <p class="install-help" id="iosHelp">To install on iPhone: open this page in Safari, tap Share, choose “Add to Home Screen”, then tap Add.</p>
+  </header>
+
+  <section class="grid" aria-label="Alumni services">
+    <a class="service" href="#" data-service="career"><div class="ico">💼</div><div class="copy"><strong>Career Development</strong><small>التطوير الوظيفي</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="membership"><div class="ico">🎓</div><div class="copy"><strong>Membership Services</strong><small>خدمات العضوية</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="discounts"><div class="ico">🏷️</div><div class="copy"><strong>Discounts &amp; Offers</strong><small>التخفيضات والعروض</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="trips"><div class="ico">✈️</div><div class="copy"><strong>Trips &amp; Travel</strong><small>الرحلات</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="certificates"><div class="ico">📜</div><div class="copy"><strong>Certificates &amp; Syndicate Services</strong><small>الشهادات وخدمات النقابات</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="community"><div class="ico">👥</div><div class="copy"><strong>Alumni Community</strong><small>مجتمع الخريجين</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="data"><div class="ico">📝</div><div class="copy"><strong>Alumni Data Update</strong><small>تحديث بيانات الخريجين</small></div><span class="arrow">›</span></a>
+    <a class="service" href="#" data-service="stories"><div class="ico">🌟</div><div class="copy"><strong>Success Stories</strong><small>قصص النجاح</small></div><span class="arrow">›</span></a>
+  </section>
+
+  <footer class="footer">
+    <strong>Stay Connected</strong>
+    <nav class="social">
+      <a href="https://wa.me/201114204219" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/share/19unWvqWph/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://instagram.com/aast_alumni_center" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </footer>
+  <p class="note">AASTMT Alumni Center</p>
+</main>
+<script>
+  // Install support: Android/Chromium browsers show the native install prompt.
+  let deferredPrompt;
+  const installBtn = document.getElementById('installBtn');
+  const iosHelp = document.getElementById('iosHelp');
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    deferredPrompt = event;
+    installBtn.style.display = 'inline-block';
+  });
+  installBtn.addEventListener('click', async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    installBtn.style.display = 'none';
+  });
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+  if (isIOS && !isStandalone) iosHelp.style.display = 'block';
+
+  // Current starter has placeholder destinations; keep behavior transparent.
+  document.querySelectorAll('.service').forEach(card => card.addEventListener('click', function(e) {
+    if (this.getAttribute('href') === '#') {
+      e.preventDefault();
+      alert('The official link for this service will be added after confirmation.');
+    }
+  }));
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+  }
+</script>
+</body>
+</html>
